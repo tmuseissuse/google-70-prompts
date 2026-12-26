@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>在 Antigravity 跑编码、测试与多智能体工作流｜Google Antigravity 提示词演示（谷歌70条第27条）</title>
+<meta name="description" content="用 Antigravity 桌面应用与 CLI 以新 Gemini 模型构建；符合条件的计划可用 Remote Agents 在云端虚拟机独立运行——发起重构或功能开发后异步看进度，回来验收通过的测试与待审 PR。任务过…">
+<link rel="canonical" href="https://tmuseissuse.github.io/google-70-prompts/tips/tip-27.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="在 Antigravity 跑编码、测试与多智能体工作流｜Google Antigravity 提示词演示（谷歌70条第27条）">
+<meta property="og:description" content="用 Antigravity 桌面应用与 CLI 以新 Gemini 模型构建；符合条件的计划可用 Remote Agents 在云端虚拟机独立运行——发起重构或功能开发后异步看进度，回来验收通过的测试与待审 PR。任务过…">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://tmuseissuse.github.io/google-70-prompts/tips/tip-27.html">
+<meta property="og:image" content="https://tmuseissuse.github.io/google-70-prompts/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="在 Antigravity 跑编码、测试与多智能体工作流｜Google Antigravity 提示词演示（谷歌70条第27条）">
+<meta name="twitter:description" content="用 Antigravity 桌面应用与 CLI 以新 Gemini 模型构建；符合条件的计划可用 Remote Agents 在云端虚拟机独立运行——发起重构或功能开发后异步看进度，回来验收通过的测试与待审 PR。任务过…">
+<meta name="twitter:image" content="https://tmuseissuse.github.io/google-70-prompts/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "在 Antigravity 跑编码、测试与多智能体工作流｜Google Antigravity 提示词演示（谷歌70条第27条）", "description": "用 Antigravity 桌面应用与 CLI 以新 Gemini 模型构建；符合条件的计划可用 Remote Agents 在云端虚拟机独立运行——发起重构或功能开发后异步看进度，回来验收通过的测试与待审 PR。任务过…", "url": "https://tmuseissuse.github.io/google-70-prompts/tips/tip-27.html", "inLanguage": "zh-CN", "isPartOf": {"@type": "WebSite", "name": "谷歌70条提示词演示案例", "url": "https://tmuseissuse.github.io/google-70-prompts/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "谷歌70条提示词演示案例", "item": "https://tmuseissuse.github.io/google-70-prompts/"}, {"@type": "ListItem", "position": 2, "name": "编程与构建", "item": "https://tmuseissuse.github.io/google-70-prompts/#tip-27"}, {"@type": "ListItem", "position": 3, "name": "在 Antigravity 跑编码、测试与多智能体工作流", "item": "https://tmuseissuse.github.io/google-70-prompts/tips/tip-27.html"}]}}</script>
+<style>:root{--bg:#f7f8fa;--card:#fff;--ink:#1a1d21;--mut:#5f6368;--line:#e3e6ea;--blue:#1558b0;--bluebg:#e8f0fe;--code:#f1f3f4}
+@media(prefers-color-scheme:dark){:root{--bg:#131518;--card:#1d2024;--ink:#e8eaed;--mut:#9aa0a6;--line:#33373d;--blue:#8ab4f8;--bluebg:#26354d;--code:#26292e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}a{color:var(--blue)}
+nav.crumbs{font-size:14px;color:var(--mut);margin-bottom:18px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px}
+.num{background:var(--blue);color:#fff;font-weight:700;border-radius:8px;padding:1px 10px}
+@media(prefers-color-scheme:dark){.num{color:#131518}}
+.prod{color:var(--blue);font-weight:600}.cat-tag{color:var(--mut)}
+h1{font-size:28px;line-height:1.35;margin:14px 0 10px}h2{font-size:19px;margin:28px 0 8px}
+.lede{color:var(--mut)}
+.prompt{background:var(--code);border-radius:12px;padding:14px 16px;white-space:pre-wrap;word-break:break-word}
+.lab{display:block;font-size:12.5px;color:var(--mut);margin-bottom:6px}
+.en{margin-top:10px;font-size:14px;color:var(--mut)}
+button.copy{margin-top:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 18px;cursor:pointer;font-size:14.5px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.tag{font-size:12.5px;color:var(--mut)}
+.cond{color:var(--mut);font-size:14.5px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:36px;font-size:14.5px}
+.related{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 18px}
+.related li{margin:8px 0}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;color:var(--mut);font-size:13.5px}</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumbs"><a href="../">谷歌70条提示词演示案例</a> › 编程与构建 › 第27条</nav>
+<main>
+<div class="meta"><span class="num">27</span><span class="prod">Google Antigravity</span><span class="cat-tag">编程与构建</span></div>
+<h1>在 Antigravity 跑编码、测试与多智能体工作流</h1>
+<p class="lede">用 Antigravity 桌面应用与 CLI 以新 Gemini 模型构建；符合条件的计划可用 Remote Agents 在云端虚拟机独立运行——发起重构或功能开发后异步看进度，回来验收通过的测试与待审 PR。任务过大时用 /swarm 并行多个隔离工作区的智能体，避免改动冲突。</p>
+<h2>可复制提示词 / 操作句</h2>
+<div class="prompt" id="prompt"><span class="lab">Google Antigravity 提示词（中文，可直接复制）</span>/swarm 把这个仓库的测试覆盖率提升到 80%：一个智能体写单元测试，一个修失败用例，最后汇总成一个 PR。</div>
+<button class="copy" id="copyBtn" type="button">复制提示词</button>
+<h2>模拟演示案例</h2>
+<div class="demo"><span class="tag">模拟演示 · 非 Google 实测</span>
+<p><strong>演示输入：</strong>在 Antigravity 里发出任务。</p>
+<p><strong>演示输出：</strong>Activity 里看到两个智能体并行进度，完成后收到测试全绿的 PR 待审。</p></div>
+<h2>适用条件</h2>
+<p class="cond">Remote Agents 需符合条件的计划；本地功能可用性以产品内显示为准。</p>
+<h2>同分类更多条目（编程与构建，第27–33条）</h2>
+<div class="related"><ul><li><a href="tip-28.html">第28条：把手绘草图变成能用的应用</a>（Gemini Canvas）</li><li><a href="tip-29.html">第29条：在 AI Studio 建 Web 或原生 Android 应用</a>（Google AI Studio）</li><li><a href="tip-30.html">第30条：用文字或照片生成可探索的交互世界</a>（Project Genie）</li><li><a href="tip-31.html">第31条：用 Docs MCP 与 Agent Skills 提升编码智能体</a>（Gemini Docs MCP）</li><li><a href="tip-32.html">第32条：文件切片：只请求需要的部分</a>（Gemini API）</li><li><a href="tip-33.html">第33条：在自己的硬件上离线跑 Gemma 4 开放模型</a>（Gemma 4）</li></ul></div>
+<div class="pager"><a href="tip-26.html">← 第26条</a><a href="../#tip-27">返回全部70条</a><a href="tip-28.html">第28条 →</a></div>
+</main>
+<footer><p>来源：<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener">Google 官方博客（2026-12-21）</a> 与 X 账号 @NewsFromGoogle（2026-12-23 转发）。中文为凝练意译，演示为模拟示例；功能可用性、免费额度与地区限制以各 Google 产品内实际显示为准。本站为独立整理页面，与 Google 无隶属关系。</p></footer>
+</div>
+<script>
+var PROMPT="/swarm 把这个仓库的测试覆盖率提升到 80%：一个智能体写单元测试，一个修失败用例，最后汇总成一个 PR。";
+document.getElementById('copyBtn').onclick=function(){
+ var btn=this;
+ function done(){btn.textContent='已复制 ✓';setTimeout(function(){btn.textContent='复制提示词';},1600);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(PROMPT).then(done,function(){fallback();});}else fallback();
+ function fallback(){var ta=document.createElement('textarea');ta.value=PROMPT;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){btn.textContent='复制失败，请长按文本手动复制';}document.body.removeChild(ta);}
+};
+</script>
+</body>
+</html>
