@@ -1,0 +1,23 @@
+{
+ "name": "谷歌70条提示词演示案例",
+ "short_name": "谷歌70条提示词",
+ "description": "谷歌2026年70条AI技巧与提示词中文意译、复制与模拟演示",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f8fa",
+ "theme_color": "#1558b0",
+ "lang": "zh-CN",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
