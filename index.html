@@ -23,7 +23,7 @@
 <link rel="icon" href="data:,">
 <title>谷歌70条提示词演示案例｜中文意译与效果演示</title>
 <style>
-:root{--bg:#f7f8fa;--card:#fff;--ink:#1a1d21;--mut:#5f6368;--line:#e3e6ea;--blue:#1a73e8;--bluebg:#e8f0fe;--green:#137333;--greenbg:#e6f4ea;--amber:#b06000;--amberbg:#fef7e0;--red:#c5221f;--code:#f1f3f4;--shadow:0 1px 3px rgba(60,64,67,.12)}
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1a1d21;--mut:#5f6368;--line:#e3e6ea;--blue:#1558b0;--bluebg:#e8f0fe;--green:#137333;--greenbg:#e6f4ea;--amber:#b06000;--amberbg:#fef7e0;--red:#c5221f;--code:#f1f3f4;--shadow:0 1px 3px rgba(60,64,67,.12)}
 @media(prefers-color-scheme:dark){:root{--bg:#131518;--card:#1d2024;--ink:#e8eaed;--mut:#9aa0a6;--line:#33373d;--blue:#8ab4f8;--bluebg:#26354d;--green:#81c995;--greenbg:#1e3325;--amber:#fdd663;--amberbg:#3a2f10;--red:#f28b82;--code:#26292e;--shadow:none}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
@@ -34,7 +34,7 @@ header{padding:34px 0 8px}
 h1{font-size:clamp(28px,5vw,42px);line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
 .lede{color:var(--mut);max-width:760px;margin:0 0 16px}
 .src{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--mut);box-shadow:var(--shadow)}
-.src a{color:var(--blue);font-weight:600;text-decoration:none}.src a:hover{text-decoration:underline}
+.src a{color:var(--blue);font-weight:600;text-decoration:underline}.src a:hover{text-decoration:underline}
 .stats{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
 .stats span{background:var(--bluebg);color:var(--blue);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
 .toolbar{position:sticky;top:0;z-index:20;background:var(--bg);padding:14px 0 10px;border-bottom:1px solid var(--line)}
@@ -80,7 +80,7 @@ h2.cat small{color:var(--mut);font-size:13px;font-weight:400}
 .cond b{color:var(--amber)}
 .empty{display:none;text-align:center;color:var(--mut);padding:60px 0}
 footer{margin-top:48px;border-top:1px solid var(--line);padding-top:20px;color:var(--mut);font-size:13.5px}
-footer a{color:var(--blue);text-decoration:none}
+footer a{color:var(--blue);text-decoration:underline}
 .toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:#202124;color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;transition:transform .25s;z-index:50;pointer-events:none}
 .toast.show{transform:translate(-50%,0)}
 </style>
